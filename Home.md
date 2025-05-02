@@ -2,7 +2,9 @@
 
 On this wiki I will write detailed instructions on how to use this library.
 
-- [Installation](Installation)
+## Installation
+Copy the Morphon folder to your Godot 4 project, and you can start using it right away!
+
 - [Defining Serializable Classes](Defining-Serializable-Classes)
 - [Saving and Loading Data](Saving-and-Loading)
 - [Working with Lists](Lists-and-Arrays)
