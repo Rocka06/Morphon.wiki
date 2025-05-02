@@ -2,7 +2,7 @@
 
 On this wiki I will write detailed instructions on how to use this library.
 
-- [Defining Serializable Classes](Defining-Serializable-Classes)
+- [Defining Serializable Resources](Defining-Serializable-Resources)
 - [Saving and Loading Data](Saving-and-Loading)
 - [Working with Lists](Lists-and-Arrays)
 - [Customizing Serialization](Advanced-Usage)
